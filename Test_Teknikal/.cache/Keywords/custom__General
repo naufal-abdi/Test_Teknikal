@@ -1,0 +1,30 @@
+{
+  "keywordFileContentHash": "69970F045A07C75517DA1DF4C7843FC0",
+  "keywordClasses": [
+    {
+      "name": "custom.General",
+      "keywordMethods": [
+        {
+          "name": "getAbsPath",
+          "parameters": [
+            {
+              "name": "dynamicPath",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": ""
+        }
+      ]
+    }
+  ],
+  "javadocParsed": true
+}
